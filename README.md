@@ -25,4 +25,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0206-reverse-linked-list](https://github.com/prabhdeep-kaur7113/Leetcode-Solutions/tree/main/0206-reverse-linked-list/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/prabhdeep-kaur7113/Leetcode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/prabhdeep-kaur7113/Leetcode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 <!---LeetCode Topics End-->
