@@ -2,19 +2,28 @@ class Solution {
 public:
     string resultingString(string s) {
         int i =0 , len = s.length() , n;
+        stack<int> st;
         while(i < len)
         {
-            if(i+1 >= len)
-                break;
-            int n = abs(s[i] - s[i+1]);
-            if(n == 1 || (s[i] == 'a' && s[i+1] =='z') || (s[i] == 'z' && s[i+1] == 'a'))
-            {
-                s.erase(i , 2);
-                if(i >0)    i--;
-            }
+            if(st.empty())
+               st.push(s[i]);
             else
-                i++;
+            {
+            int n = abs(s[i] - st.top());
+            if(n == 1 || (s[i] == 'a' && st.top() =='z') || (s[i] == 'z' && st.top() == 'a'))
+                st.pop();
+            else
+                st.push(s[i]);
+            }
+            i++;
         }
+        s.clear();
+        while(!st.empty())
+        {
+            s.push_back(st.top());
+            st.pop();
+        }
+        reverse(s.begin(), s.end());
         return s;
     }
 };
