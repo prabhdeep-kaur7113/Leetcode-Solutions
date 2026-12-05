@@ -32,5 +32,14 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/prabhdeep-kaur7113/Leetcode-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/prabhdeep-kaur7113/Leetcode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/prabhdeep-kaur7113/Leetcode-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/prabhdeep-kaur7113/Leetcode-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 <!---LeetCode Topics End-->
